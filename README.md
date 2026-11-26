@@ -1,16 +1,16 @@
 # Financial KPI Extractor
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.38-FF4B4B)
-![LangChain](https://img.shields.io/badge/LangChain-0.2-green)
-![Llama 3](https://img.shields.io/badge/Model-Llama_3.3-purple)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.51-FF4B4B)
+![LangChain](https://img.shields.io/badge/LangChain-1.1-green)
+![Model](https://img.shields.io/badge/Model-gpt--oss--120b-purple)
 
 **An AI-powered application that extracts structured financial data (Revenue & EPS) from unstructured news articles and earnings reports.**
 
 ## About The Project
 Financial analysts often spend hours reading through earnings reports to find key metrics. This tool automates that process using **Large Language Models (LLMs)**.
 
-The application uses **LangChain** to orchestrate the extraction pipeline. By feeding raw text (e.g., a news snippet or earnings release) into specialized **Prompt Templates**, it guides **Llama 3.3 (via Groq)** to accurately identify and extract:
+The application uses **LangChain** to orchestrate the extraction pipeline. By feeding raw text (e.g., a news snippet or earnings release) into specialized **Prompt Templates**, it guides **gpt-oss-120b (via Groq)** to accurately identify and extract:
 
 *   **Revenue:** Actual vs. Expected
 *   **EPS (Earnings Per Share):** Actual vs. Expected
@@ -20,10 +20,10 @@ The data is then cleaned and visualized interactively using **Plotly**.
 ---
 ### Key Features
 *   **LangChain Orchestration**: Utilizes LangChain to manage API calls and parse LLM responses into structured JSON.
-*   **Prompt Engineering**: Implements strict system prompts to ensure the model correctly distinguishes between "GAAP" and "Adjusted" metrics.
+*   **Prompt Engineering**: A focused prompt with a fixed set of output keys (actual and expected revenue and EPS), returned as JSON only.
 *   **Dynamic Visualization:** Side-by-side bar charts for instant performance comparison.
 *   **Data Export:** Download extracted results as a CSV file.
-*   **Robust Parsing:** Handles variations in text (e.g., "$25 billion" vs "25B") through context-aware **prompts**.
+*   **Values with Units**: The prompt asks the model to return each value with its unit (million or billion).
 ---
 
 ## [Live App](https://financial-kpi-extractor.streamlit.app/)
@@ -49,7 +49,7 @@ financial-kpi-extractor/
 ## Tech Stack
 *   **Frontend:** [Streamlit](https://streamlit.io/) (UI/UX)
 *   **Backend:** [LangChain](https://www.langchain.com/) (LLM Orchestration)
-*   **AI Model:** Llama 3.3-70b-versatile (via [Groq API](https://groq.com/))
+*   **AI Model:** gpt-oss-120b via [Groq API](https://groq.com/) (originally Llama 3.3 70B; migrated after Groq retired it in Aug 2026)
 *   **Data Viz:** Plotly & Pandas
 *   **Language:** Python
 ---
@@ -57,7 +57,7 @@ financial-kpi-extractor/
 ## How It Works
 
 1. User pastes financial news text  
-2. `data_extractor.extract()` sends prompt → Groq Llama 3.3  
+2. `data_extractor.extract()` sends prompt → Groq (gpt-oss-120b)
 3. LangChain returns structured KPIs in JSON  
 4. Streamlit displays:
    - A table  
