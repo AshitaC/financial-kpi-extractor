@@ -24,6 +24,7 @@ The data is then cleaned and visualized interactively using **Plotly**.
 *   **Dynamic Visualization:** Side-by-side bar charts for instant performance comparison.
 *   **Data Export:** Download extracted results as a CSV file.
 *   **Values with Units**: The prompt asks the model to return each value with its unit (million or billion).
+*   **Schema Validation**: Validates every LLM response against a Pydantic model to reject malformed outputs and missing data.
 ---
 
 ## [Live App](https://financial-kpi-extractor.streamlit.app/)
