@@ -1,5 +1,15 @@
 # Evaluation
 
+```mermaid
+flowchart LR
+    Sets["24 labeled snippets<br/>dev + held-out"] --> App["The app's extract()<br/>gpt-oss-120b"]
+    Sets --> Regex["Regex baseline<br/>frozen rules"]
+    App --> Norm["normalize.py<br/>text to numbers"]
+    Norm --> Score["run_eval.py<br/>answer key + sanity checks"]
+    Regex --> Score
+    Score --> Out["summary.md and scores CSVs"]
+```
+
 Scores the app's LLM extractor (`data_extractor.extract`) and a regex baseline against hand-labeled answer keys.
 
 | File | What it is |
