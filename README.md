@@ -43,6 +43,7 @@ financial-kpi-extractor/
 ├── main.py              # Frontend UI and visualization logic
 ├── data_extractor.py    # Backend LLM chain and prompt engineering
 ├── requirements.txt     # Python dependencies
+├── eval/                # Evaluation: test sets, regex baseline, runner, results
 └── README.md            # Project documentation
 ```
 ----
@@ -66,6 +67,24 @@ financial-kpi-extractor/
    - CSV download option  
 
 ---
+## Evaluation
+
+I measured the extractor against hand-labeled earnings snippets with known answers, and compared it with a simple regex baseline.
+
+- **Test data:** 24 invented earnings snippets with common traps (GAAP vs. adjusted EPS, prior-year figures, losses, mixed units, numbers in words). 14 form a dev set; 10 form a held-out set written after the regex rules were frozen.
+- **Scoring:** correct = within 1% (EPS: within $0.01). An empty answer is correct only when the article doesn't state the value.
+
+**Held-out results (gpt-oss-120b, Nov 2026)**
+
+| Field | Regex baseline | LLM |
+|---|---|---|
+| Revenue actual | 9/10 | 10/10 |
+| Revenue expected | 6/10 | 10/10 |
+| EPS actual | 8/10 | 8/10 |
+| EPS expected | 9/10 | 9/10 |
+| **All fields** | **80%** | **92%** |
+
+On the dev set: regex 84%, LLM 95%.
 
 
 Contact
