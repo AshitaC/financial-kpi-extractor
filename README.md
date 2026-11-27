@@ -66,7 +66,23 @@ financial-kpi-extractor/
    - Interactive bar charts  
    - CSV download option  
 
----
+
+## Architecture
+
+```mermaid
+flowchart LR
+    User["User"] -->|"Pastes article"| UI["Streamlit UI<br/>main.py"]
+    UI --> Extract["extract()<br/>data_extractor.py"]
+    Extract --> Prompt["Prompt<br/>4 KPI fields, null if not stated"]
+    Prompt --> Groq["Groq LLM<br/>gpt-oss-120b"]
+    Groq --> Parser["JSON parser"]
+    Parser --> Schema["Pydantic schema<br/>FinancialKPIs"]
+    Schema -->|"4 validated fields"| Output["Table, Plotly charts, CSV"]
+    Output --> User
+    Parser -.->|"Invalid JSON"| Error["Clear error in the UI"]
+    Schema -.->|"Wrong shape or no KPIs"| Error
+```
+
 ## Evaluation
 
 I measured the extractor against hand-labeled earnings snippets with known answers, and compared it with a simple regex baseline.
