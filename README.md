@@ -90,7 +90,7 @@ I measured the extractor against hand-labeled earnings snippets with known answe
 - **Test data:** 24 invented earnings snippets with common traps (GAAP vs. adjusted EPS, prior-year figures, losses, mixed units, numbers in words). 14 form a dev set; 10 form a held-out set written after the regex rules were frozen.
 - **Scoring:** correct = within 1% (EPS: within $0.01). An empty answer is correct only when the article doesn't state the value.
 
-**Held-out results (gpt-oss-120b, Nov 2026)**
+**Held-out results**
 
 | Field | Regex baseline | LLM |
 |---|---|---|
