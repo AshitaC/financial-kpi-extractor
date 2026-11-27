@@ -1,0 +1,66 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "run_date": "2026-11-27",
+ "outputs": {
+  "H1": {
+   "revenue_actual": "$3.36 billion",
+   "revenue_expected": "$3.29 billion",
+   "eps_actual": "$1.07 per share",
+   "eps_expected": "$0.98 per share"
+  },
+  "H2": {
+   "revenue_actual": "812 million",
+   "revenue_expected": "798 million",
+   "eps_actual": "0.46",
+   "eps_expected": "0.44"
+  },
+  "H3": {
+   "revenue_actual": "640 million",
+   "revenue_expected": "700 million",
+   "eps_actual": "-0.21 per share",
+   "eps_expected": "-0.25 per share"
+  },
+  "H4": {
+   "revenue_actual": "2.1 billion",
+   "revenue_expected": null,
+   "eps_actual": "$1.52",
+   "eps_expected": "$1.60"
+  },
+  "H5": {
+   "revenue_actual": "1.04 billion",
+   "revenue_expected": "1.01 billion",
+   "eps_actual": "18 cents",
+   "eps_expected": "18 cents"
+  },
+  "H6": {
+   "revenue_actual": "6.8 billion",
+   "revenue_expected": "6.7 billion",
+   "eps_actual": "2.17 per share",
+   "eps_expected": "1.90 per share"
+  },
+  "H7": {
+   "revenue_actual": "455.2 million",
+   "revenue_expected": null,
+   "eps_actual": "3 cents",
+   "eps_expected": null
+  },
+  "H8": {
+   "revenue_actual": "93.5 million",
+   "revenue_expected": "97 million",
+   "eps_actual": "8 cents",
+   "eps_expected": "6 cents"
+  },
+  "H9": {
+   "revenue_actual": "1,215 million",
+   "revenue_expected": "1.19 billion",
+   "eps_actual": "2.44",
+   "eps_expected": "2.31"
+  },
+  "H10": {
+   "revenue_actual": "$4.88 billion",
+   "revenue_expected": "$4.95 billion",
+   "eps_actual": "$0.92 per share",
+   "eps_expected": "$0.88 per share"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "run_date": "2026-11-27",
+ "outputs": {
+  "1": {
+   "revenue_actual": "2.41 billion",
+   "revenue_expected": "2.35 billion",
+   "eps_actual": "1.18 dollars",
+   "eps_expected": "1.10 dollars"
+  },
+  "2": {
+   "revenue_actual": "1.12 billion",
+   "revenue_expected": "1,090 million",
+   "eps_actual": "0.64 per share",
+   "eps_expected": "0.61 per share"
+  },
+  "3": {
+   "revenue_actual": "918 million",
+   "revenue_expected": "930 million",
+   "eps_actual": "72 cents per share",
+   "eps_expected": "58 cents per share"
+  },
+  "4": {
+   "revenue_actual": "3.05 billion",
+   "revenue_expected": "3.05 billion",
+   "eps_actual": "$0.55 per share",
+   "eps_expected": "$0.52 per share"
+  },
+  "5": {
+   "revenue_actual": "$1.46 billion",
+   "revenue_expected": "$1.40 billion",
+   "eps_actual": "$0.87",
+   "eps_expected": "$0.80"
+  },
+  "6": {
+   "revenue_actual": "287 million",
+   "revenue_expected": null,
+   "eps_actual": "0.09",
+   "eps_expected": null
+  },
+  "7": {
+   "revenue_actual": "640.5 million",
+   "revenue_expected": "655 million",
+   "eps_actual": "12 cents per share",
+   "eps_expected": "15 cents per share"
+  },
+  "8": {
+   "revenue_actual": "5.6 billion",
+   "revenue_expected": "5.8 billion",
+   "eps_actual": null,
+   "eps_expected": null
+  },
+  "9": {
+   "revenue_actual": "4.2 billion",
+   "revenue_expected": "4.1 billion",
+   "eps_actual": "$1.35",
+   "eps_expected": "$1.28"
+  },
+  "10": {
+   "revenue_actual": "1.4 billion dollars",
+   "revenue_expected": "1.35 billion dollars",
+   "eps_actual": "31 cents per share",
+   "eps_expected": "30 cents per share"
+  },
+  "11": {
+   "revenue_actual": "$2.75B",
+   "revenue_expected": "$2.68B",
+   "eps_actual": "$2.08 per share",
+   "eps_expected": "$1.95 per share"
+  },
+  "12": {
+   "revenue_actual": "25.18 billion",
+   "revenue_expected": "25.37 billion",
+   "eps_actual": "62 cents",
+   "eps_expected": "58 cents"
+  },
+  "13": {
+   "revenue_actual": "455 million",
+   "revenue_expected": null,
+   "eps_actual": "0.44",
+   "eps_expected": "0.40"
+  },
+  "14": {
+   "revenue_actual": "812 million",
+   "revenue_expected": "820 million",
+   "eps_actual": "-$0.05 per share",
+   "eps_expected": "$0.00 per share"
+  }
+ }
+}
